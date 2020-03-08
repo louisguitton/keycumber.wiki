@@ -27,7 +27,7 @@ Open your terminal (click on the launchpad icon in your Dock and type Terminal i
 
 ## Step 5 (only needs to be done once)
 
-Install the program by copy/paste-ing these 3 commands one after the other:
+Install the program by copy/paste-ing these 3 commands one after the other (the first command might take a few minutes to be completed):
 
 ```sh
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
