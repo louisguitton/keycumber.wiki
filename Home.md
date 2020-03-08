@@ -104,13 +104,11 @@ You’re done! 🚀You should see a green confirmation message appearing in your
 
 ## Pro Tips
 
-- `-d path_to_your_file.csv` = your ‘destinations.csv’ file.
-- `-m path_to_your_file.csv` = your ‘modifiers.csv’ file.
-- `path_to_your_file.csv` = from where the program will pull your .csv kws files.
-- `-o ~/Documents/output/` = where you want your final file (aka combined kws list) to be stored. In this example it will be stored in the ‘Documents’ folder of your computer. If you want your final document to be stored in another place just swap ‘Documents’ for: **Desktop** or **Downloads** in the command line (_use the arrows keys of your keyboard to go up and down the command line_). eg:
-
-    ```sh
-    keycumber -d ~/Downloads/destinations.csv -m ~/Downloads/modifiers.csv -o ~/Desktop/output/
-    ```
+![pro tips](img/pro_tips.png)
 
 - You won't always need to match destinations with modifiers, sometimes you will need to match modifiers with modifiers (ie. solo holiday senior). But to make it more convenient when you copy/paste the command, you can rename your files in order to always have 1 file called "destinations.csv" and 1 file called "modifiers.csv". When matching 2 modifiers together, it's up to you to decide which modifier you will put in the "destinations.csv" file. Since you can specify in which order you want to mix and match your kws (see step 8), it does not really matter!
+- If you encounter an issue, refer to the error message in red.
+
+```diff
+- Error: Make sure you're passing CSV files to -d and -m
+```
