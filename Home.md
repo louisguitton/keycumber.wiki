@@ -65,13 +65,13 @@ After pressing enter this line will appear:
 Max number of rows to include in the output file(s). [inf]:
 ```
 
-> **Note**: This command enables you to specify if your want your list to be broken down in multiples files. For example, since kwfinder limits the import to 700 KWs, you can beak down your list to files containing 700 rows each. Let say you want to limit the number of rows, you just need to type 700 and press enter.
+> **Note**: This command enables you to specify if you want your list to be broken down in multiples files. For example, if you're using the tool [kwfinder](https://kwfinder.com/) to run SV analysis, it limits the import to 700 KWs. Thanks to this command you can beak down your list into multiple files containing 700 rows each. Let's say you want to limit the number of rows, you just need to type 700 and press enter.
 
 ```txt
 Max number of rows to include in the output file(s). [inf]: 700
 ```
 
-You can put the number you want and it will automatically create several .csv files as an output. _If you don’t need to specify a number just press enter_.
+_You can put the number you want and it will automatically create several .csv files as an output. _If you don’t need to specify a number just press enter_._
 
 ## Step 8
 
@@ -92,9 +92,9 @@ _If you don’t specify an order just press enter and `destination_first` will b
 
 You’re done! 🚀You should see a green confirmation message appearing in your Terminal giving you the path where to find your combined keywords' list:
 
-```txt
+<span style="color:green">
 Keywords successfully combined. Output stored in /Users/eleonorecodjo-sauvage/Documents/output.csv
-```
+</span>
 
 ![output single file](img/step_9_output.png)
 
