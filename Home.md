@@ -92,9 +92,9 @@ _If you don’t specify an order just press enter and `destination_first` will b
 
 You’re done! 🚀You should see a green confirmation message appearing in your Terminal giving you the path where to find your combined keywords' list:
 
-<span style="color:green">
-Keywords successfully combined. Output stored in /Users/eleonorecodjo-sauvage/Documents/output.csv
-</span>
+```diff
++ Keywords successfully combined. Output stored in /Users/eleonorecodjo-sauvage/Documents/output.csv
+```
 
 ![output single file](img/step_9_output.png)
 
