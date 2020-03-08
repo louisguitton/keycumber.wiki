@@ -7,9 +7,9 @@
 Create your KWs lists on a GSheet.
 There should be no headers.
 
-![destinations GSheet](img/step_1_destinations.png)
+<img src="img/step_1_destinations.png" width="50%" alt="destinations GSheet"/>
 
-![modifiers GSheet](img/step_1_modifiers.png)
+<img src="img/step_1_modifiers.png" width="50%" alt="modifiers GSheet"/>
 
 ## Step 2
 
@@ -113,4 +113,4 @@ You’re done! 🚀You should see a green confirmation message appearing in your
     keycumber -d ~/Downloads/destinations.csv -m ~/Downloads/modifiers.csv -o ~/Desktop/output/
     ```
 
-- You won't always need to match destinations with modifiers, sometimes you will need to match modifiers with modifiers (ie. solo holiday senior). But to make it more convenient when you copy/paste the command, you can rename your files in order to always have 1 file called "destinations.csv" and 1 file called "modifiers.csv". When matching 2 modifiers together, it's up to you to decide which modifier you will put in the "destinations.csv" file Since you can specify in which order you want to mix and match your kws (see step 8), it does not really matter!
+- You won't always need to match destinations with modifiers, sometimes you will need to match modifiers with modifiers (ie. solo holiday senior). But to make it more convenient when you copy/paste the command, you can rename your files in order to always have 1 file called "destinations.csv" and 1 file called "modifiers.csv". When matching 2 modifiers together, it's up to you to decide which modifier you will put in the "destinations.csv" file. Since you can specify in which order you want to mix and match your kws (see step 8), it does not really matter!
