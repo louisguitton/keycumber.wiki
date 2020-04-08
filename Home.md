@@ -44,7 +44,7 @@ brew install python
 ```sh
 pip3 install -U keycumber
 # this command also updates keycumber to newer version
-# this is useful if you've reported and a bug and it got fixed
+# this is useful if you've reported a bug and it got fixed
 ```
 
 ....and press enter
