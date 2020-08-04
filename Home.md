@@ -34,6 +34,12 @@ Install the program by copy/paste-ing these 3 commands one after the other (the 
 ```
 
 ....and press enter
+The program will prompt for your password, enter your Mac password. It will seem like the password is not getting entered but it is.
+
+```sh 
+chsh -s /bin/zsh
+```
+....and press enter
 
 ```sh
 brew install python
